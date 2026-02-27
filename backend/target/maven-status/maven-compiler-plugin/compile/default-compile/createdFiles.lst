@@ -1,0 +1,3 @@
+com/yinxl/usercenter/infrastructure/security/JwtAuthenticationFilter.class
+com/yinxl/usercenter/application/role/model/UpdateRoleCommand.class
+com/yinxl/usercenter/interfaces/rest/assembler/RoleCommandAssemblerImpl.class

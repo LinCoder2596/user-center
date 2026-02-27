@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: user-center
+  profiles:
+    default: dev
+
+server:
+  port: 8101
+  servlet:
+    context-path: /
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+user-center:
+  jwt:
+    issuer: user-center
+    access-token-ttl-seconds: 1800
+    refresh-token-ttl-seconds: 604800
